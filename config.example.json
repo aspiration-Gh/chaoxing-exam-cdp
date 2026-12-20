@@ -1,0 +1,5 @@
+{
+  "courseId": "填课程ID（浏览器地址栏 examnotes?courseId=... 那串）",
+  "classId": "填班级ID（地址栏 classId=...）",
+  "cpi": "填cpi（地址栏 cpi=...）"
+}
