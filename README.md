@@ -89,7 +89,7 @@ python scripts\build_compact.py out.docx       :: 生成 Word（题干 + 全部�
 
 ## 未来发展
 
-- 未来如果有需要，会加入人机验证自动化模块
+- **未来如果有需要，会加入人机验证自动化模块**
 - macOS / Linux 适配（Chromium/Chrome 同接口，主要改启动参数）
 - 从考试列表页自动读 examId，免手抄
 
